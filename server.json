@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jverlee/agentsms",
+  "title": "AgentSMS",
+  "description": "Send a text to yourself or opted-in people: \"send me a text when ___\". Free 3 texts/day.",
+  "version": "1.1.1",
+  "websiteUrl": "https://agentsms.dev",
+  "repository": {
+    "url": "https://github.com/jverlee/agentsms",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://agentsms.dev/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://agentsms.dev/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentsms.dev/mcp"
+    }
+  ]
+}
