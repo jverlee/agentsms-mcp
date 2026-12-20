@@ -3,10 +3,10 @@
   "name": "io.github.jverlee/agentsms",
   "title": "AgentSMS",
   "description": "Send a text to yourself or opted-in people: \"send me a text when ___\". Free 3 texts/day.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://agentsms.dev",
   "repository": {
-    "url": "https://github.com/jverlee/agentsms",
+    "url": "https://github.com/jverlee/agentsms-mcp",
     "source": "github"
   },
   "icons": [
