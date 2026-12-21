@@ -27,6 +27,7 @@ The sign-in page asks for your phone number and waits for you to reply 1. That's
 | Claude (claude.ai, desktop, mobile) | Settings → Connectors → search **AgentSMS**, or Add custom connector with `https://agentsms.dev/mcp` |
 | ChatGPT | Apps → search **AgentSMS** (or Settings → Apps → Create with `https://agentsms.dev/mcp`) |
 | Claude Code | `claude mcp add --transport http agentsms https://agentsms.dev/mcp` |
+| Claude Code plugin (server + `text-me` skill) | `/plugin install agentsms --marketplace jverlee/agentsms-mcp` |
 | Cursor | [Add to Cursor](https://cursor.com/en/install-mcp?name=agentsms&config=eyJ1cmwiOiAiaHR0cHM6Ly9hZ2VudHNtcy5kZXYvbWNwIn0=) |
 | VS Code (Copilot) | [Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=agentsms&config=%7B%22type%22%3A%20%22http%22%2C%20%22url%22%3A%20%22https%3A//agentsms.dev/mcp%22%7D) |
 | Cline, Windsurf, Zed, Goose, Gemini CLI, others | Add a remote (Streamable HTTP) server with URL `https://agentsms.dev/mcp` |
@@ -42,6 +43,10 @@ Generic config:
 ```
 
 No MCP? Agents can use the REST API: `POST https://agentsms.dev/api/v1/connect` returns a link for the person; once they reply 1 the agent gets its key automatically. Full steps in [llms.txt](https://agentsms.dev/llms.txt).
+
+## Skill: text-me
+
+[`skills/text-me/SKILL.md`](skills/text-me/SKILL.md) teaches Claude Code (and any agent that reads skills) when to text you: when a long task finishes, fails, or is waiting on you. Install it with the plugin above, or copy it into `~/.claude/skills/text-me/`. Then just say "text me when the tests pass."
 
 ## Tools
 

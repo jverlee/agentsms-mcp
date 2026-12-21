@@ -1,0 +1,13 @@
+{
+  "name": "agentsms",
+  "owner": { "name": "AgentSMS", "url": "https://agentsms.dev" },
+  "plugins": [
+    {
+      "name": "agentsms",
+      "source": "./",
+      "description": "Let Claude text your phone when a task finishes or needs you. Adds the AgentSMS MCP server and a text-me skill.",
+      "homepage": "https://agentsms.dev",
+      "category": "productivity"
+    }
+  ]
+}
