@@ -1,0 +1,10 @@
+{
+  "name": "agentsms",
+  "description": "Let Claude text your phone: \"text me when the tests pass.\" Adds the AgentSMS MCP server and a text-me skill. Free for 3 texts a day.",
+  "version": "1.0.0",
+  "author": { "name": "AgentSMS", "url": "https://agentsms.dev" },
+  "homepage": "https://agentsms.dev",
+  "repository": "https://github.com/jverlee/agentsms-mcp",
+  "license": "MIT",
+  "keywords": ["sms", "text message", "notifications", "reminders", "claude code"]
+}
