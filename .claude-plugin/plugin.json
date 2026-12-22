@@ -2,7 +2,7 @@
   "name": "agentsms",
   "displayName": "AgentSMS",
   "description": "Let Claude text your phone: \"text me when the tests pass.\" Adds the AgentSMS connector and a text-me skill that offers a text when work will run long. Free for 3 texts a day.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
     "name": "AgentSMS",
     "url": "https://agentsms.dev"
@@ -15,7 +15,7 @@
     "text message",
     "notifications",
     "reminders",
-    "claude code"
+    "texting"
   ],
   "privacyPolicyUrl": "https://agentsms.dev/privacy",
   "termsOfServiceUrl": "https://agentsms.dev/terms",
