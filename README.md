@@ -1,7 +1,5 @@
 # AgentSMS: let your AI send a text
 
-[![AgentSMS MCP connector](https://glama.ai/mcp/connectors/io.github.jverlee/agentsms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jverlee/agentsms)
-
 **AgentSMS gives Claude, ChatGPT, Cursor, VS Code Copilot or any MCP agent the ability to send text messages (SMS).** Ask your assistant:
 
 - "Send me a text when the build finishes."
@@ -14,7 +12,7 @@ Setup is one step for the person being texted: enter a US mobile number and repl
 - Website: https://agentsms.dev
 - Remote MCP server: `https://agentsms.dev/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE)
 - Docs for AI agents: https://agentsms.dev/llms.txt · OpenAPI: https://agentsms.dev/openapi.json
-- Official MCP Registry: `io.github.jverlee/agentsms`
+- Official MCP Registry: `io.github.jverlee/agentsms` · [Glama listing](https://glama.ai/mcp/connectors/io.github.jverlee/agentsms)
 
 This repository holds the public docs and manifests. The service itself is hosted; there is nothing to install or run locally.
 
