@@ -31,9 +31,4 @@ Pass the person's name as `to`. They must have opted in first: with a Pro plan, 
 
 ## If AgentSMS isn't connected yet
 
-The plugin already includes the server, so the user only needs to sign in:
-
-- Claude Code: run `/mcp`, choose agentsms, and authenticate.
-- Claude app: connect AgentSMS when prompted, or from the connector settings.
-
-The sign-in page asks for their US mobile number, and they reply 1 to the confirmation text. No account, app or API key is needed. It's free for 3 texts a day, and they can reply STOP at any time.
+Tell the user to connect AgentSMS from the connector prompt or the connector list in their app. The sign-in page asks for their US mobile number, and they reply 1 to the confirmation text. No account or app is needed. It's free for 3 texts a day, and they can reply STOP at any time.
