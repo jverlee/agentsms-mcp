@@ -44,15 +44,29 @@ Generic config:
 
 No MCP? Agents can use the REST API: `POST https://agentsms.dev/api/v1/connect` returns a link for the person; once they reply 1 the agent gets its key automatically. Full steps in [llms.txt](https://agentsms.dev/llms.txt).
 
-## Skill: text-me
+## Claude plugin
 
-[`skills/text-me/SKILL.md`](skills/text-me/SKILL.md) teaches Claude Code (and any agent that reads skills) when to text you: when a long task finishes, fails, or is waiting on you. Install it with the plugin above, or copy it into `~/.claude/skills/text-me/`. Then just say "text me when the tests pass."
+The plugin contains two things and runs no code on your computer (no hooks, scripts or local servers):
+
+- **The AgentSMS connector:** the hosted server at `https://agentsms.dev/mcp`, the only place the plugin sends data.
+- **The [`text-me` skill](skills/text-me/SKILL.md):** teaches Claude when a text is useful. When work will run long, Claude can offer once to text you when it finishes. It texts only after you ask or say yes.
+
+After installing, sign in when prompted (in Claude Code, run `/mcp` and choose agentsms). Then try:
+
+- "Text me when the tests pass."
+- "Summarize this in three bullets and text them to me."
+- "Remind me by text tomorrow at 8am to call the dentist."
+- "How many texts do I have left?"
+
+**Not working?** Ask "Is texting set up for me?" to check the connection. If no confirmation text arrives, check that the number is a US mobile number. If you replied STOP earlier, reply START. For anything else, use https://agentsms.dev/support.
 
 ## Tools
 
 | Tool | What it does |
 |---|---|
-| `send_text(message, to?)` | Send a text to the user, or to an opted-in contact by name ("to": "Sarah"). Up to 480 characters. |
+| `send_text(message, to?, send_at?)` | Send a text to the user, or to an opted-in contact by name ("to": "Sarah"), now or up to 30 days ahead. Up to 480 characters. |
+| `list_scheduled_texts()` | Texts scheduled for later. |
+| `cancel_scheduled_text(schedule_id)` | Cancel a scheduled text. |
 | `check_status()` | Whether texting is set up, the masked number, texts left. |
 | `get_usage()` | Plan, texts left, and an upgrade/manage link. |
 | `list_contacts()` | Other people you can text and their status. |
@@ -63,6 +77,10 @@ No MCP? Agents can use the REST API: `POST https://agentsms.dev/api/v1/connect` 
 
 - **Free:** 3 texts a day to yourself.
 - **Pro:** $9/month for 500 texts, shared across up to 20 people who opted in (family, coworkers).
+
+## Data
+
+AgentSMS receives the messages you ask it to send, plus your phone number, time zone, replies and opt-in record. If you invite a contact, it also receives their name and number. It also logs which app and version connected and which tools were called. It doesn't receive the rest of your conversation. Data is shared only with the providers that run the service (the SMS carrier partner, and Stripe for payments). Messages and settings are kept while your account is active and deleted within 30 days of a deletion request; opt-in records are kept for 4 years after your last activity. Details: https://agentsms.dev/privacy.
 
 ## Rules
 
