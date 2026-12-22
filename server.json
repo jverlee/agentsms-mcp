@@ -9,22 +9,6 @@
     "url": "https://github.com/jverlee/agentsms-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://agentsms.dev/icon.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
-    },
-    {
-      "src": "https://agentsms.dev/apple-icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "180x180"
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
