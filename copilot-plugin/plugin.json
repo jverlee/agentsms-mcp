@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentsms",
+  "version": "1.0.0",
+  "description": "Get a text message when a long task finishes, fails or needs a decision. Adds the AgentSMS server and a skill that covers when to offer a text and what to put in it. US mobile numbers only.",
+  "author": { "name": "Jon VerLee", "url": "https://github.com/jverlee" },
+  "homepage": "https://agentsms.dev",
+  "repository": "https://github.com/jverlee/agentsms-mcp",
+  "license": "MIT",
+  "keywords": ["sms", "notifications", "text-message", "reminders"]
+}
