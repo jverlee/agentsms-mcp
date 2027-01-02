@@ -21,6 +21,12 @@ Connect AgentSMS when Claude asks you to. The sign-in page asks for your US mobi
 
 AgentSMS also works with ChatGPT, Cursor, VS Code and other assistants that accept remote servers. Setup guides are at https://agentsms.dev/guides.
 
+## Texting family, friends and teammates
+
+On the Pro plan, Claude can also text up to 20 people, including you. It isn't for advertising or mass texts, so each person has to agree first by replying 1 to an invite. After that, ask for a text to them by name.
+
+Texts come from AgentSMS's own number, not yours. A text to someone else starts with who sent it, for example "Sam's Claude:", so they know it was written by your AI.
+
 ## What Claude can do
 
 | Tool | What it does |
